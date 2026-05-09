@@ -1,2 +1,19 @@
 # calorie-planner
-A modern Kenyan calorie planner web app built with HTML, CSS, and JavaScript featuring personalized meal plans, BMI tracking, macro calculations, Nairobi street food calories, water tracking, dark mode, and affordable Kenyan nutrition guides.
+
+Calorie Planner HkM is a modern Kenyan nutrition and calorie tracking web app designed for affordable meal planning, fitness goals, and healthy living.
+
+The app includes:
+- Personalized calorie calculations
+- BMI & macro tracking
+- Kenyan meal plans
+- Nairobi street food calorie guide
+- Water intake tracker
+- Dark mode UI
+- Responsive dashboard
+- Supplement planning support
+
+Built with:
+- HTML
+- CSS
+- JavaScript
+- Chart.js
